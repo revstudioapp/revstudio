@@ -3,7 +3,7 @@
 RevStudio is a Windows app that turns an idea into a finished animated video: an AI director writes the script and storyboard, you approve it, and the video renders on your own computer.
 
 - Website: https://revstudio.app
-- Download: the installer is in [Releases](https://github.com/revstudioapp/revstudio/releases) (coming soon)
+- Download: [RevStudio-Setup-0.1.0.exe](https://github.com/revstudioapp/revstudio/releases/latest/download/RevStudio-Setup-0.1.0.exe) (Windows 10 and 11), or see [Releases](https://github.com/revstudioapp/revstudio/releases/latest)
 - Help: support@revstudio.app
 
 ![RevStudio home](screenshots/home.png)
