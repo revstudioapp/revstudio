@@ -59,10 +59,5 @@ Previews in the app are for illustration; your result may differ. New styles are
 |---|---|
 | ![Welcome](screenshots/welcome.png) | ![Agents](screenshots/connect.png) |
 
-## Open source
-RevStudio is built on open-source software. Every project we use, with its licence, is listed in [NOTICES.md](NOTICES.md), and the same file is installed with the app.
-
 ## Security
 Found a security problem? See [SECURITY.md](SECURITY.md).
-
-This repository holds the installer releases, the licence notices and how to report a security problem. The app's source code is not published here.
