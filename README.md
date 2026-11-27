@@ -1,21 +1,50 @@
 # RevStudio
 
-RevStudio is a Windows app that turns an idea into a finished animated video: an AI director writes the script and storyboard, you approve it, and the video renders on your own computer.
+**Your idea, animated, on your own computer.**
 
-- Website: https://revstudio.app
-- Download: [RevStudio-Setup-0.1.0.exe](https://github.com/revstudioapp/revstudio/releases/latest/download/RevStudio-Setup-0.1.0.exe) (Windows 10 and 11), or see [Releases](https://github.com/revstudioapp/revstudio/releases/latest)
-- Help: support@revstudio.app
+RevStudio is an AI animation studio for Windows. Tell your AI agent the idea; the RevStudio Director writes the story and the storyboard, you approve them, and RevStudio draws and renders every frame on your own laptop, in the style you pick.
+
+**[Download for Windows](https://github.com/revstudioapp/revstudio/releases/latest/download/RevStudio-Setup-0.1.0.exe)** · [Website](https://revstudio.app) · [Pricing](https://revstudio.app/#pricing) · support@revstudio.app
 
 ![RevStudio home](screenshots/home.png)
 
-## How it works
-1. Type your idea, a topic or a full story, and pick a style (or let the AI choose one).
-2. Check the look in a few frames, then the storyboard. Nothing renders until you approve it.
-3. RevStudio draws and renders the video on your computer.
+## Made on your computer
+- **Runs locally.** Every frame, the voice and the captions are made on your own PC. Nothing renders in the cloud.
+- **Your files stay with you.** Projects, videos and keys are kept on your computer. Our server only checks your plan.
+- **Your own AI.** RevStudio works with the AI agent you already use, billed by that service with no markup from us.
 
-Your AI (Claude Code, OpenCode, Cursor or Codex) writes the videos. RevStudio connects to it from the Agents page.
+## How it works
+1. **Pick a style, or let AI make one.** Choose from 62 styles, describe a look in your own words, or add a reference video and RevStudio makes yours in that look.
+2. **Your agent writes it.** Tell Claude Code, Codex, OpenCode or Cursor your idea. It writes the story through the RevStudio connector, and the facts in it are checked on the web, with a source for each.
+3. **Approve the look.** You get a style sheet for your video: colours, characters, places, captions and rules, with sample frames. Keep each part, or say what to change. Nothing renders until you approve it.
+4. **Check the storyboard.** Every shot as a picture, with its words, caption and camera move. Critics check each still for shadows, contrast, brightness, composition and readability before you see it.
+5. **Render on your laptop.** Picture, voice and captions in 9:16, 1:1 or 16:9. Then open the video in its folder.
+6. **Fix one scene.** Change one scene later and only that scene is drawn again. The rest stays as you approved it.
+
+## Characters, voices and sound
+- **Characters:** the look you approve sets your cast once, so they stay the same from shot to shot. You can also add your own pictures to use.
+- **8 languages:** English, Hindi, Spanish, French, Italian, Portuguese, Japanese and Chinese, with free voices and captions. Captions can be in another language than the voice. Add your own ElevenLabs key for more voices.
+- **Your own voice:** record a scene yourself instead of the AI voice.
+- **Music only when you ask:** no music by default. Ask for a tune, or add your own track.
 
 ![Styles](screenshots/styles.png)
+
+## Plans
+| Plan | Price | Videos | Quality |
+|---|---|---|---|
+| Free | $0 | 2 videos | 720p, with a watermark |
+| Starter | $3.99 once | 10 videos | 720p, no watermark |
+| Creator | $8.99 a month | 20 videos a month | up to 1080p, no watermark |
+| Pro | $14.99 a month | unlimited | up to 1080p, no watermark |
+| Lifetime early access | $9.97 once, first 150 only | unlimited, forever | up to 1080p, no watermark |
+
+Every plan has every style. A video counts when you start its look; new looks, storyboard changes, the render and fixes to that video are included. Yearly prices are on the [website](https://revstudio.app/#pricing).
+
+## Requirements
+- Windows 10 or 11, 64-bit.
+- About 2 GB of free disk space. On first start, the app sets up the studio (about 1 GB download, with pause and resume).
+- Internet for sign-in and your AI agent. Rendering runs on your computer.
+- Windows may show "Windows protected your PC" because RevStudio is new: click More info, then Run anyway.
 
 ## 62 animation styles
 Previews in the app are for illustration; your result may differ. New styles are added regularly.
