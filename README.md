@@ -4,7 +4,7 @@
 
 RevStudio is an AI animation studio for Windows. Tell your AI agent the idea; the RevStudio Director writes the story and the storyboard, you approve them, and RevStudio draws and renders every frame on your own laptop, in the style you pick.
 
-**[Download for Windows](https://github.com/revstudioapp/revstudio/releases/latest/download/RevStudio-Setup-0.1.0.exe)** · [Website](https://revstudio.app) · [Pricing](https://revstudio.app/#pricing) · support@revstudio.app
+**[Download for Windows](https://revstudio.app/download)** · [Website](https://revstudio.app) · [Pricing](https://revstudio.app/#pricing) · support@revstudio.app
 
 ![RevStudio home](screenshots/home.png)
 
@@ -44,7 +44,19 @@ Every plan has every style. A video counts when you start its look; new looks, s
 - Windows 10 or 11, 64-bit.
 - About 2 GB of free disk space. On first start, the app sets up the studio (about 1 GB download, with pause and resume).
 - Internet for sign-in and your AI agent. Rendering runs on your computer.
-- Windows may show "Windows protected your PC" because RevStudio is new: click More info, then Run anyway.
+
+## Installing on Windows
+RevStudio isn't code-signed yet, so the first time you run the installer, Windows shows "Windows protected your PC".
+
+1. Click **More info**.
+
+   ![Windows protected your PC: click More info](screenshots/install-1-more-info.png)
+
+2. Click **Run anyway**.
+
+   ![Windows protected your PC: click Run anyway](screenshots/install-2-run-anyway.png)
+
+Then follow the installer. When RevStudio opens, it sets up the studio by itself.
 
 ## 62 animation styles
 Previews in the app are for illustration; your result may differ. New styles are added regularly.
