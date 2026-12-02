@@ -58,6 +58,12 @@ RevStudio isn't code-signed yet, so the first time you run the installer, Window
 
 Then follow the installer. When RevStudio opens, it sets up the studio by itself.
 
+## How updates work
+- **In the background.** RevStudio checks for a new version when it opens and every few hours, and downloads it while you work.
+- **Restart to update.** When it is ready, RevStudio says so: restart now, or later and it updates when you close it.
+- **Small fixes are quiet.** They install when you close RevStudio, with no message.
+- **Your projects stay.** Updates never touch your projects, videos or settings.
+
 ## 62 animation styles
 Previews in the app are for illustration; your result may differ. New styles are added regularly.
 
